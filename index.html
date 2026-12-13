@@ -45,9 +45,13 @@ details p,details li,.body li{font-size:14px;color:var(--muted)}ul{padding-left:
 .project-links .button{margin:0;letter-spacing:normal}
 .feature + .feature{margin-top:24px}
 .project-media{display:flex;flex-direction:column;justify-content:center;min-width:0;margin:0;background:#0E1612}
-.project-media img,.project-media video{display:block;width:100%;height:auto}
-.project-media video{aspect-ratio:16/9;background:#0E1612}
+.project-media img,.feature-video video{display:block;width:100%;height:auto}
 .project-media figcaption{padding:8px 16px;color:var(--muted);font-size:12px}
+.feature-video{grid-column:1/-1;margin:0;padding:0;background:#0E1612}
+.feature-video > summary{padding:14px 24px}
+.feature-video > summary:hover{color:var(--ivory)}
+.feature-video > summary:focus-visible{outline-offset:-4px}
+.feature-video video{max-width:880px;margin:0 auto 18px;aspect-ratio:16/9;background:#0E1612}
 .body{padding:30px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
 .work{border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--panel);display:flex;flex-direction:column}
@@ -115,11 +119,11 @@ footer{padding-top:24px;padding-bottom:36px;color:var(--muted);font-size:11px;di
 
 <article id="let-me-in" class="feature" aria-labelledby="let-me-in-title">
   <figure class="project-media">
-    <video controls playsinline preload="none" width="1280" height="720" poster="assets/let-me-in/teaser-poster.jpg" aria-label="Let Me In 개발 티저">
-      <source src="assets/let-me-in/teaser.mp4" type="video/mp4">
-      <a href="assets/let-me-in/teaser.mp4">Let Me In 티저 영상 열기</a>
-    </video>
-    <figcaption>개발 티저 · 약 34초</figcaption>
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/let-me-in/title-screen.jpg">
+      <img src="assets/let-me-in/title-screen.gif" alt="Let Me In 타이틀 화면. 네 명의 메이드가 촛불이 켜진 식탁을 둘러싸고 있고 왼쪽에 게임 메뉴가 보인다." width="720" height="405" loading="lazy">
+    </picture>
+    <figcaption>인게임 타이틀 화면</figcaption>
   </figure>
   <div class="body">
     <div class="kicker">4인 협동 탈출 게임 <span class="status live">개발 중</span></div>
@@ -138,12 +142,22 @@ footer{padding-top:24px;padding-bottom:36px;color:var(--muted);font-size:11px;di
       </ul>
     </details>
   </div>
+  <details class="feature-video">
+    <summary>Let Me In 티저 영상 보기 · 33초</summary>
+    <video controls playsinline preload="none" width="1280" height="720" poster="assets/let-me-in/teaser-poster.jpg" aria-label="Let Me In 33초 티저">
+      <source src="assets/let-me-in/teaser.mp4" type="video/mp4">
+      <a href="assets/let-me-in/teaser.mp4">Let Me In 티저 영상 열기</a>
+    </video>
+  </details>
 </article>
 
 <article id="project-elis" class="feature" aria-labelledby="project-elis-title">
   <figure class="project-media">
-    <img src="assets/elis/title-screen.jpg" alt="ELIS 타이틀 화면. 모자를 쓴 인물이 아이를 감싸고 있고 왼쪽에 게임 메뉴가 보인다." width="1200" height="640" loading="lazy">
-    <figcaption>언리얼 엔진 타이틀 화면</figcaption>
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/elis/title-screen.jpg">
+      <img src="assets/elis/title-screen.gif" alt="ELIS 타이틀 화면. 모자를 쓴 인물이 아이를 감싸고 있고 왼쪽에 게임 메뉴가 보인다." width="800" height="450" loading="lazy">
+    </picture>
+    <figcaption>인게임 타이틀 화면</figcaption>
   </figure>
   <div class="body">
     <div class="kicker">개인 장기 프로젝트 <span class="status live">개발 중</span></div>
@@ -152,6 +166,13 @@ footer{padding-top:24px;padding-bottom:36px;color:var(--muted);font-size:11px;di
     <div class="tags"><span>세계관·연표</span><span>시나리오·분기</span><span>전투 시스템</span><span>UI 기획</span><span>Unreal Engine</span></div>
     <details><summary>기획 상세 보기</summary><ul><li>세계관과 역사 연표, 캐릭터·팩션·지역 설정, 챕터별 플롯과 트리트먼트</li><li>플레이어 선택에 따른 분기와 팩션 관계·보상 구조</li><li>적의 체력을 그리드로 표현하고 <b>탄두 조립과 사격</b>을 연결한 로그라이트 전투 — 그리드 조작이 ‘실제로 쏘는 감각’과 몰입을 해치지 않는지 검토 중</li><li>디오라마 맵을 허브로, 상호작용을 통해 전투·대화·미니게임 스테이지로 진입하는 구조</li><li>대화·전투 UI 기획, 캐릭터 디자인과 콘셉트 아트</li><li>변경 이력과 개발 인계 체계를 문서화해 작업이 개인의 기억에 의존하지 않도록 관리</li></ul></details>
   </div>
+  <details class="feature-video">
+    <summary>ELIS 첫 컷신 「3호의 복도」 보기 · 55초</summary>
+    <video controls playsinline preload="none" width="1280" height="720" poster="assets/elis/opening-poster.jpg" aria-label="PROJECT ELIS 첫 컷신 3호의 복도">
+      <source src="assets/elis/opening.mp4" type="video/mp4">
+      <a href="assets/elis/opening.mp4">ELIS 첫 컷신 영상 열기</a>
+    </video>
+  </details>
 </article>
 
 <div class="galhead"><div class="subhead" style="margin:0">PROJECT ELIS — IN-ENGINE</div><span>언리얼 엔진 개발 중 화면 · 2026.11 – 12</span></div>
@@ -254,4 +275,11 @@ footer{padding-top:24px;padding-bottom:36px;color:var(--muted);font-size:11px;di
 <section id="contact" class="contact"><div><div class="eyebrow">Contact</div><h2>함께 만들고 싶은 이야기가 있다면</h2><p>게임 시나리오·내러티브, 퀘스트·콘텐츠, 시스템 기획 직무에 지원하고 있습니다.</p><p style="margin-top:20px"><a class="mail" href="mailto:johnpark14@naver.com">johnpark14@naver.com</a></p></div><a class="button" href="#top">맨 위로 ↑</a></section>
 </main>
 <footer><span>© 2026 박홍근 PARK HONG GEUN</span><span>GAME · NARRATIVE DESIGN PORTFOLIO</span></footer>
+<script>
+for (const panel of document.querySelectorAll('.feature-video')) {
+  panel.addEventListener('toggle', () => {
+    if (!panel.open) panel.querySelector('video').pause();
+  });
+}
+</script>
 </body></html>
