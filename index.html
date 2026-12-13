@@ -54,9 +54,15 @@ details p,details li,.body li{font-size:14px;color:var(--muted)}ul{padding-left:
 .miniart{height:130px;padding:22px 24px;display:flex;justify-content:space-between;align-items:end;background:linear-gradient(140deg,#35493D,#26372D)}
 .miniart b{font-size:40px;letter-spacing:-.06em;line-height:1}.miniart span{font-size:10px;letter-spacing:.13em;color:var(--ivory);text-align:right}
 .miniart.book{background:var(--ivory);color:var(--bg)}.miniart.book span{color:var(--gold-ink)}
-.miniart.gold{background:linear-gradient(140deg,#C99A3E,#8E6B2A);color:var(--bg)}.miniart.gold span{color:var(--bg)}
-.miniart.deep{background:linear-gradient(140deg,#1D2A23,#0E1612);border-bottom:1px solid var(--line)}
 .work .body{padding:22px 24px}
+.preview{margin:0;background:#0E1612;border-bottom:1px solid var(--line)}
+.preview a{display:block}
+.preview a:focus-visible{outline-offset:-4px}
+.preview img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain}
+.preview figcaption{padding:7px 14px;color:var(--muted);font-size:12px}
+.preview a:hover img{filter:brightness(1.08)}
+.related:hover{color:var(--ivory)}
+.related{color:var(--gold);font-size:13px;text-decoration:underline;text-underline-offset:3px}
 .subhead{margin:46px 0 4px;font-size:13px;color:var(--gold);letter-spacing:.12em;font-weight:700}
 /* timeline */
 .timeline{list-style:none;padding:0;margin:0;border-left:1px solid var(--line)}
@@ -66,6 +72,8 @@ details p,details li,.body li{font-size:14px;color:var(--muted)}ul{padding-left:
 .two{display:grid;grid-template-columns:1.1fr 1fr;gap:40px}
 .card{border:1px solid var(--line);border-radius:8px;padding:22px 24px;background:var(--panel)}
 .card h3{font-size:18px;margin-top:4px}
+.card.with-preview{padding:0;overflow:hidden}
+.card.with-preview .body{padding:18px 24px 22px}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.chips span{font-size:12px;padding:3px 9px;border-radius:3px;background:#26372D;color:var(--ivory)}
 .stat{font-family:Georgia,serif;font-size:42px;color:var(--gold);line-height:1;letter-spacing:-.03em}.stat small{font-size:14px;color:var(--muted);font-family:system-ui,sans-serif;margin-left:4px}
 /* ATT */
@@ -157,16 +165,26 @@ footer{padding-top:24px;padding-bottom:36px;color:var(--muted);font-size:11px;di
 <p class="notice">개발 중 캡처로, 최종 품질과 다를 수 있습니다.</p>
 
 <div class="grid">
-<article class="work"><div class="miniart gold"><b>LILY.</b><span>FIXER OFFICE<br>SIMULATION</span></div><div class="body"><div class="kicker">02 / 팀 프로젝트 · 5인 <span class="status live">진행 중</span></div><h3>프로젝트 릴리</h3><p>해결사 사무소 시뮬레이션(PC). 시나리오 중심이던 역할을 시스템·콘텐츠 기획과 개발 PM으로 확장한 프로젝트입니다.</p><dl class="meta"><dt>담당</dt><dd>시스템·콘텐츠 기획, 개발 PM</dd><dt>기간</dt><dd>2025.04 ~</dd><dt>팀</dt><dd>기획 1 · 아트 3 · 프로그래머 1</dd></dl>
+<article id="project-lily" class="work">
+<figure class="preview"><a href="assets/pr/lily.webp" target="_blank" rel="noopener" aria-describedby="lily-preview"><img src="assets/pr/lily.webp" alt="사무소에서 NPC 코요테가 등장하는 대화 화면" width="424" height="242" loading="lazy"></a><figcaption id="lily-preview">NPC 대화 화면 목업</figcaption></figure>
+<div class="body"><div class="kicker">02 / 팀 프로젝트 · 5인 <span class="status live">진행 중</span></div><h3>프로젝트 릴리</h3><p>해결사 사무소 시뮬레이션(PC). 시나리오 중심이던 역할을 시스템·콘텐츠 기획과 개발 PM으로 확장한 프로젝트입니다.</p><dl class="meta"><dt>담당</dt><dd>시스템·콘텐츠 기획, 개발 PM</dd><dt>기간</dt><dd>2025.04 ~</dd><dt>팀</dt><dd>기획 1 · 아트 3 · 프로그래머 1</dd></dl>
 <details><summary>기여 상세</summary><ul><li>메인 시스템 코어 루프 기획</li><li>NPC·레벨·시스템 기획, 대사 및 의뢰 스크립트 작성</li><li>개발 일정 관리</li><li>NotebookLM으로 기획서 작성 시간 단축, AI 활용 목업 제작 시도</li></ul></details></div></article>
 
-<article class="work"><div class="miniart"><b>HOST.</b><span>GUILD<br>RECEPTION SIM</span></div><div class="body"><div class="kicker">03 / 팀 프로젝트 · 6인 <span class="status done">종료</span></div><h3>프로젝트 호스트</h3><p>길드 접객 시뮬레이터(PC·모바일). 시스템 구현 방향이 바뀌자 시나리오를 그에 맞게 다시 설계하며, 게임 전체 완성도를 위해 창작 의도를 조정하는 법을 배웠습니다.</p><dl class="meta"><dt>담당</dt><dd>시나리오 기획</dd><dt>기간</dt><dd>2022.03 – 2023.04</dd><dt>팀</dt><dd>기획 2 · 아트 2 · 프로그래머 2</dd></dl>
+<article id="project-host" class="work">
+<figure class="preview"><a href="assets/pr/host.webp" target="_blank" rel="noopener" aria-describedby="host-preview"><img src="assets/pr/host.webp" alt="길드 카운터에서 손님을 맞는 프로젝트 호스트 플레이 화면" width="693" height="393" loading="lazy"></a><figcaption id="host-preview">길드 접객 프로토타입</figcaption></figure>
+<div class="body"><div class="kicker">03 / 팀 프로젝트 · 6인 <span class="status done">종료</span></div><h3>프로젝트 호스트</h3><p>길드 접객 시뮬레이터(PC·모바일). 시스템 구현 방향이 바뀌자 시나리오를 그에 맞게 다시 설계하며, 게임 전체 완성도를 위해 창작 의도를 조정하는 법을 배웠습니다.</p><dl class="meta"><dt>담당</dt><dd>시나리오 기획</dd><dt>기간</dt><dd>2022.03 – 2023.04</dd><dt>팀</dt><dd>기획 2 · 아트 2 · 프로그래머 2</dd></dl>
+<a class="related" href="#lucernia">프리퀄 루체르니아 보기</a>
 <details><summary>기여 상세</summary><ul><li>챕터 1 프로토타입 제작, 세계관·NPC 세부 기획</li><li>NPC 다이얼로그 데이터베이스 작성</li><li>시스템에 맞춘 시나리오 변경</li><li>Notion · Confluence · Google Drive 기반 협업, 리소스·데이터 관리</li></ul></details></div></article>
 
-<article class="work"><div class="miniart book"><b>호연가</b><span>NARRATIVE<br>PLATFORM ADV.</span></div><div class="body"><div class="kicker">04 / 팀 프로젝트 · 4인 <span class="status done">종료</span></div><h3>호연가 — 여우가 사랑하는 이야기</h3><p>모바일 내러티브 플랫폼 어드벤처. 첫 팀 개발에서 같은 기획서도 직군마다 다르게 읽힌다는 것을 겪고, 기획서의 구체성과 정확성의 중요성을 배웠습니다.</p><dl class="meta"><dt>담당</dt><dd>시나리오 기획</dd><dt>기간</dt><dd>2021.03 – 2021.09</dd><dt>팀</dt><dd>기획 1 · 아트 2 · 프로그래머 1</dd></dl>
+<article id="hoyeonga" class="work">
+<figure class="preview"><a href="assets/pr/hoyeonga.webp" target="_blank" rel="noopener" aria-describedby="hoyeonga-preview"><img src="assets/pr/hoyeonga.webp" alt="호연가의 탐색, 챕터 선택, 전투, 아이템 화면 네 장" width="979" height="427" loading="lazy"></a><figcaption id="hoyeonga-preview">모바일 프로토타입 화면</figcaption></figure>
+<div class="body"><div class="kicker">04 / 팀 프로젝트 · 4인 <span class="status done">종료</span></div><h3>호연가 — 여우가 사랑하는 이야기</h3><p>모바일 내러티브 플랫폼 어드벤처. 첫 팀 개발에서 같은 기획서도 직군마다 다르게 읽힌다는 것을 겪고, 기획서의 구체성과 정확성의 중요성을 배웠습니다.</p><dl class="meta"><dt>담당</dt><dd>시나리오 기획</dd><dt>기간</dt><dd>2021.03 – 2021.09</dd><dt>팀</dt><dd>기획 1 · 아트 2 · 프로그래머 1</dd></dl>
+<a class="related" href="#hoyeonga-novel">호연가 소설화 보기</a>
 <details><summary>기여 상세</summary><ul><li>챕터 1~4 프로토타입 제작, 세계관·NPC 세부 기획</li><li>프로그래머·아트와의 협업 파이프라인 설계</li><li>BGM·캐릭터 외주 진행</li></ul></details></div></article>
 
-<article class="work"><div class="miniart deep"><b>LOGI.</b><span>SOLO DEV<br>AI-ASSISTED</span></div><div class="body"><div class="kicker">05 / 1인 개발</div><h3>이세계 물류센터</h3><p>택배 분류 미니게임(PC). 기획을 문서에 머물게 하지 않고 직접 플레이 가능한 결과물로 확인하기 위해, AI와 협업해 구현부터 리소스까지 혼자 만들었습니다.</p><div class="tags"><span>GPT · Codex 코딩</span><span>Gemini 스프라이트</span><span>ElevenLabs 음성</span><span>Suno BGM</span></div>
+<article id="logistics" class="work">
+<figure class="preview"><a href="assets/pr/logistics.webp" target="_blank" rel="noopener" aria-describedby="logistics-preview"><img src="assets/pr/logistics.webp" alt="분류 기계와 문양이 다른 택배 상자가 보이는 이세계 물류센터 플레이 화면" width="543" height="304" loading="lazy"></a><figcaption id="logistics-preview">택배 분류 미니게임 화면</figcaption></figure>
+<div class="body"><div class="kicker">05 / 1인 개발</div><h3>이세계 물류센터</h3><p>택배 분류 미니게임(PC). 기획을 문서에 머물게 하지 않고 직접 플레이 가능한 결과물로 확인하기 위해, AI와 협업해 구현부터 리소스까지 혼자 만들었습니다.</p><div class="tags"><span>GPT · Codex 코딩</span><span>Gemini 스프라이트</span><span>ElevenLabs 음성</span><span>Suno BGM</span></div>
 <details><summary>배운 점</summary><ul><li>프롬프트의 밀도와 결과물 품질 관리</li><li>AI를 활용한 액션·프로토타입·툴 제작</li></ul></details></div></article>
 </div>
 
@@ -198,12 +216,30 @@ footer{padding-top:24px;padding-bottom:36px;color:var(--muted);font-size:11px;di
 
 <section id="writing"><div class="heading"><h2>Writing & Analysis</h2><span>창작 · 역기획</span></div>
 <div class="grid3">
-<div class="card"><div class="kicker">역기획</div><h3>로스트아크 퀘스트</h3><p>창작 퀘스트를 쓰며 부족했던 문서 구조를 개선하기 위해 진행. 에피소드 › 퀘스트 › 퀘스트 스텝으로 계층을 나누고, 각 단계의 기획 의도·흐름·예외 처리를 정리했습니다.</p></div>
-<div class="card"><div class="kicker">창작 기획</div><h3>로스트아크 퀘스트</h3><p>레퍼런스 로어를 활용해 깊이 있는 유저층의 공감을 유도하는 퀘스트 창작. 컷씬 리소스 가이드라인을 만들고 이를 바탕으로 AI 목업을 제작했습니다.</p></div>
-<div class="card"><div class="kicker">창작 기획</div><h3>림버스 컴퍼니 캐릭터</h3><p>메인 챕터·서브 이벤트 로테이션을 고려한 팩션 선정, 전투 메타에 맞춘 목표와 트레잇 설계, 문학 속 인물의 재해석. 전용 스크립트·배경·BGM은 AI로 제작했습니다.</p></div>
-<div class="card"><div class="kicker">소설</div><h3>호연가 소설화</h3><p>프로젝트 호연가의 내러티브를 4부 구성의 문학 소설로 집필 — 여우를 살린 소연 스님과, 그를 찾아 영물의 숲을 헤매는 여우의 이야기.</p></div>
-<div class="card"><div class="kicker">웹소설 · 콘티</div><h3>루체르니아 IP</h3><p>프로젝트 호스트의 프리퀄을 웹소설 형태로 집필하고, 스토리보드 콘티를 작성해 웹툰화를 시도했습니다.</p></div>
-<div class="card"><div class="kicker">습관</div><h3>데일리 묘사 노트</h3><p>무작위 콘텐츠와 장면을 골라 텍스트로 묘사하고, 그 결과를 AI 소스로 삼아 장면을 재구성하는 연습을 이어가고 있습니다.</p></div>
+<article id="lost-ark-analysis" class="card with-preview">
+<figure class="preview"><a href="assets/pr/lost-ark-analysis.webp" target="_blank" rel="noopener" aria-describedby="lost-ark-analysis-preview"><img src="assets/pr/lost-ark-analysis.webp" alt="에피소드의 퀘스트와 주요 장면을 순서대로 나타낸 구조도" width="489" height="275" loading="lazy"></a><figcaption id="lost-ark-analysis-preview">에피소드 퀘스트 구조도</figcaption></figure>
+<div class="body"><div class="kicker">역기획</div><h3>로스트아크 퀘스트</h3><p>창작 퀘스트를 쓰며 부족했던 문서 구조를 개선하기 위해 진행. 에피소드 › 퀘스트 › 퀘스트 스텝으로 계층을 나누고, 각 단계의 기획 의도·흐름·예외 처리를 정리했습니다.</p></div>
+</article>
+<article id="lost-ark-original" class="card with-preview">
+<figure class="preview"><a href="assets/pr/lost-ark-original.webp" target="_blank" rel="noopener" aria-describedby="lost-ark-original-preview"><img src="assets/pr/lost-ark-original.webp" alt="서재에서 편지를 읽는 인물을 그린 로스트아크 창작 퀘스트 장면" width="373" height="213" loading="lazy"></a><figcaption id="lost-ark-original-preview">창작 퀘스트 AI 컷신 목업</figcaption></figure>
+<div class="body"><div class="kicker">창작 기획</div><h3>로스트아크 퀘스트</h3><p>레퍼런스 로어를 활용해 깊이 있는 유저층의 공감을 유도하는 퀘스트 창작. 컷씬 리소스 가이드라인을 만들고 이를 바탕으로 AI 목업을 제작했습니다.</p></div>
+</article>
+<article id="limbus-character" class="card with-preview">
+<figure class="preview"><a href="assets/pr/limbus.webp" target="_blank" rel="noopener" aria-describedby="limbus-preview"><img src="assets/pr/limbus.webp" alt="캐릭터 시안과 설정을 나란히 보여 주는 신규 인격 기획서 일부" width="490" height="276" loading="lazy"></a><figcaption id="limbus-preview">신규 인격 소개 페이지</figcaption></figure>
+<div class="body"><div class="kicker">창작 기획</div><h3>림버스 컴퍼니 캐릭터</h3><p>메인 챕터·서브 이벤트 로테이션을 고려한 팩션 선정, 전투 메타에 맞춘 목표와 트레잇 설계, 문학 속 인물의 재해석. 전용 스크립트·배경·BGM은 AI로 제작했습니다.</p></div>
+</article>
+<article id="hoyeonga-novel" class="card with-preview">
+<figure class="preview"><a href="assets/pr/hoyeonga-novel.webp" target="_blank" rel="noopener" aria-describedby="hoyeonga-novel-preview"><img src="assets/pr/hoyeonga-novel.webp" alt="가을 숲속에서 여우 꼬리가 달린 인물과 아이가 함께 있는 삽화" width="755" height="425" loading="lazy"></a><figcaption id="hoyeonga-novel-preview">호연가 소설 장면 삽화</figcaption></figure>
+<div class="body"><div class="kicker">소설</div><h3>호연가 소설화</h3><p>프로젝트 호연가의 내러티브를 4부 구성의 문학 소설로 집필 — 여우를 살린 소연 스님과, 그를 찾아 영물의 숲을 헤매는 여우의 이야기.</p><a class="related" href="#hoyeonga">원작 게임 보기</a></div>
+</article>
+<article id="lucernia" class="card with-preview">
+<figure class="preview"><a href="assets/pr/lucernia.webp" target="_blank" rel="noopener" aria-describedby="lucernia-preview"><img src="assets/pr/lucernia.webp" alt="제복을 입고 손 위로 마법을 펼치는 루체르니아 인물" width="283" height="425" loading="lazy"></a><figcaption id="lucernia-preview">루체르니아 인물 삽화</figcaption></figure>
+<div class="body"><div class="kicker">웹소설 · 콘티</div><h3>루체르니아 IP</h3><p>프로젝트 호스트의 프리퀄을 웹소설 형태로 집필하고, 스토리보드 콘티를 작성해 웹툰화를 시도했습니다.</p><a class="related" href="#project-host">프로젝트 호스트 보기</a></div>
+</article>
+<article id="description-notes" class="card with-preview">
+<figure class="preview"><a href="assets/pr/description-notes.webp" target="_blank" rel="noopener" aria-describedby="description-notes-preview"><img src="assets/pr/description-notes.webp" alt="눈 덮인 숲에서 망토를 입은 인물들이 흰 늑대를 마주한 장면" width="755" height="425" loading="lazy"></a><figcaption id="description-notes-preview">텍스트 묘사를 AI로 재구성한 장면</figcaption></figure>
+<div class="body"><div class="kicker">습관</div><h3>데일리 묘사 노트</h3><p>무작위 콘텐츠와 장면을 골라 텍스트로 묘사하고, 그 결과를 AI 소스로 삼아 장면을 재구성하는 연습을 이어가고 있습니다.</p></div>
+</article>
 </div>
 </section>
 
