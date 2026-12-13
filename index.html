@@ -76,6 +76,15 @@ details p,details li,.body li{font-size:14px;color:var(--muted)}ul{padding-left:
 .contact .mail{font-size:clamp(20px,3vw,30px);color:var(--ivory);border-bottom:1px solid var(--gold);letter-spacing:-.02em}
 .contact .mail:hover{color:var(--gold)}
 footer{padding-top:24px;padding-bottom:36px;color:var(--muted);font-size:11px;display:flex;justify-content:space-between}
+.art.shot{background:linear-gradient(0deg,#0E1612F0 0%,#0E161299 38%,transparent 70%),url(assets/elis/combat-grid.jpg) center/cover}.art.shot:before{display:none}
+.gallery{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:auto auto;gap:12px;margin-top:14px}
+.gallery figure{display:flex;flex-direction:column;margin:0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#0E1612}
+.gallery figure:first-child{grid-row:span 2}.gallery img{display:block;width:100%;object-fit:cover;aspect-ratio:16/9}
+.gallery figure:first-child img{flex:1;min-height:0;aspect-ratio:auto}@media(max-width:720px){.gallery figure:first-child img{aspect-ratio:16/9;flex:none}}
+.gallery figcaption{font-size:12px;color:var(--muted);padding:8px 12px;border-top:1px solid var(--line)}
+.gallery figcaption b{color:var(--gold);font-weight:600;margin-right:6px}
+.galhead{display:flex;justify-content:space-between;align-items:baseline;margin-top:22px}.galhead span{font-size:11px;color:var(--muted)}
+@media(max-width:720px){.gallery{grid-template-columns:1fr 1fr}.gallery figure:first-child{grid-column:span 2;grid-row:auto}}
 @media(max-width:860px){.grid3{grid-template-columns:1fr 1fr}}
 @media(max-width:720px){nav{padding:14px 18px}nav div{gap:12px;font-size:11px}nav div a.opt{display:none}main,footer{padding-left:18px;padding-right:18px}.hero{padding:56px 0 42px;grid-template-columns:1fr;gap:22px}.feature,.grid,.grid3,.att,.two,.statement{grid-template-columns:1fr}.statement,.two{gap:26px}.art{min-height:230px}.body{padding:22px}section{padding:45px 0}.heading{align-items:flex-start}.heading span{max-width:130px;text-align:right}.contact{display:block}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -94,8 +103,18 @@ footer{padding-top:24px;padding-bottom:36px;color:var(--muted);font-size:11px;di
 
 <section id="works"><div class="heading"><h2>Selected works</h2><span>게임 개발 프로젝트</span></div>
 
-<article class="feature"><div class="art" aria-label="ELIS 타이포그래피 표지"><div class="ring" aria-hidden="true"></div><b>ELIS</b><small>WESTERNPUNK / POST-APOCALYPSE</small></div><div class="body"><div class="kicker">01 / 개인 장기 프로젝트 <span class="status live">개발 중</span></div><h3>PROJECT ELIS</h3><p><b>“누가 더 인간다운가?”</b> 인간과 기계의 경계를 묻는 웨스턴펑크 포스트아포칼립스 게임. 세계관 집필부터 전투 시스템 설계, 언리얼 엔진 프로토타입까지 혼자 진행하고 있습니다.</p><div class="tags"><span>세계관·연표</span><span>시나리오·분기</span><span>전투 시스템</span><span>UI 기획</span><span>Unreal Engine</span></div>
-<details><summary>기획 상세 보기</summary><ul><li>세계관과 역사 연표, 캐릭터·팩션·지역 설정, 챕터별 플롯과 트리트먼트</li><li>플레이어 선택에 따른 분기와 팩션 관계·보상 구조</li><li>적의 체력을 그리드로 표현하고 <b>탄두 조립과 사격</b>을 연결한 로그라이트 전투 — 그리드 조작이 ‘실제로 쏘는 감각’과 몰입을 해치지 않는지 검토 중</li><li>디오라마 맵을 허브로, 상호작용을 통해 전투·대화·미니게임 스테이지로 진입하는 구조</li><li>대화·전투 UI 기획, 캐릭터 디자인과 콘셉트 아트</li><li>변경 이력과 개발 인계 체계를 문서화해 작업이 개인의 기억에 의존하지 않도록 관리</li></ul><p class="notice">완성·출시작이 아닌 진행 중인 프로토타입입니다. 기획서와 플레이 영상은 추후 공개 예정입니다.</p></details></div></article>
+<article class="feature"><div class="art shot" role="img" aria-label="ELIS 전투 화면 — 적 체력 그리드와 탄두 실린더"><b>ELIS</b><small>WESTERNPUNK / POST-APOCALYPSE</small></div><div class="body"><div class="kicker">01 / 개인 장기 프로젝트 <span class="status live">개발 중</span></div><h3>PROJECT ELIS</h3><p><b>“누가 더 인간다운가?”</b> 인간과 기계의 경계를 묻는 웨스턴펑크 포스트아포칼립스 게임. 세계관 집필부터 전투 시스템 설계, 언리얼 엔진 프로토타입까지 혼자 진행하고 있습니다.</p><div class="tags"><span>세계관·연표</span><span>시나리오·분기</span><span>전투 시스템</span><span>UI 기획</span><span>Unreal Engine</span></div>
+<details><summary>기획 상세 보기</summary><ul><li>세계관과 역사 연표, 캐릭터·팩션·지역 설정, 챕터별 플롯과 트리트먼트</li><li>플레이어 선택에 따른 분기와 팩션 관계·보상 구조</li><li>적의 체력을 그리드로 표현하고 <b>탄두 조립과 사격</b>을 연결한 로그라이트 전투 — 그리드 조작이 ‘실제로 쏘는 감각’과 몰입을 해치지 않는지 검토 중</li><li>디오라마 맵을 허브로, 상호작용을 통해 전투·대화·미니게임 스테이지로 진입하는 구조</li><li>대화·전투 UI 기획, 캐릭터 디자인과 콘셉트 아트</li><li>변경 이력과 개발 인계 체계를 문서화해 작업이 개인의 기억에 의존하지 않도록 관리</li></ul><p class="notice">완성·출시작이 아닌 진행 중인 프로토타입입니다. 아래에 개발 중 화면을 공개하며, 기획서와 플레이 영상은 추후 추가 예정입니다.</p></details></div></article>
+
+<div class="galhead"><div class="subhead" style="margin:0">PROJECT ELIS — IN-ENGINE</div><span>언리얼 엔진 개발 중 화면 · 2026.11 – 12</span></div>
+<div class="gallery">
+<figure><img src="assets/elis/combat-grid.jpg" alt="ELIS 전투: 적 위에 표시된 체력 그리드와 리볼버 실린더 UI" loading="lazy"><figcaption><b>전투</b>적의 체력을 그리드로 표시하고, 실린더에 장전한 탄두로 사격해 칸을 지워 나갑니다.</figcaption></figure>
+<figure><img src="assets/elis/combat-cover.jpg" alt="ELIS 전투: 엄폐 중 탄두 조립 패널" loading="lazy"><figcaption><b>엄폐·조립</b>엄폐 중 탄두를 조립</figcaption></figure>
+<figure><img src="assets/elis/diorama-hub.jpg" alt="ELIS 프롤로그 연구소 디오라마 전경" loading="lazy"><figcaption><b>허브</b>프롤로그 연구소 디오라마</figcaption></figure>
+<figure><img src="assets/elis/field-lab.jpg" alt="ELIS 필드: 노엘의 실험실을 걷는 캐릭터" loading="lazy"><figcaption><b>필드</b>노엘의 실험실</figcaption></figure>
+<figure><img src="assets/elis/minigame-med.jpg" alt="ELIS 미니게임: 투약 스테이지 화면" loading="lazy"><figcaption><b>미니게임</b>투약 스테이지</figcaption></figure>
+</div>
+<p class="notice">개발 중 캡처로, 최종 품질과 다를 수 있습니다.</p>
 
 <div class="grid">
 <article class="work"><div class="miniart gold"><b>LILY.</b><span>FIXER OFFICE<br>SIMULATION</span></div><div class="body"><div class="kicker">02 / 팀 프로젝트 · 5인 <span class="status live">진행 중</span></div><h3>프로젝트 릴리</h3><p>해결사 사무소 시뮬레이션(PC). 시나리오 중심이던 역할을 시스템·콘텐츠 기획과 개발 PM으로 확장한 프로젝트입니다.</p><dl class="meta"><dt>담당</dt><dd>시스템·콘텐츠 기획, 개발 PM</dd><dt>기간</dt><dd>2025.04 ~</dd><dt>팀</dt><dd>기획 1 · 아트 3 · 프로그래머 1</dd></dl>
