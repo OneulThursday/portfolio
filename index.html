@@ -1,4 +1,162 @@
 <!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="게임 기획 및 내러티브 디자인 포트폴리오 예시"><title>Portfolio — Game & Narrative Design</title><style>
-:root{color-scheme:dark;--bg:#141F1A;--ivory:#F2EDE1;--gold:#C99A3E;--panel:#1D2A23;--text:var(--ivory);--muted:#C4C7B7;--line:#3D4B3F;--accent:var(--gold);--ink:#26372D;--ink-muted:#4F5D50;--gold-ink:#745219}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,'Malgun Gothic',sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:5px}header{position:sticky;top:0;background:#141F1AF2;z-index:10;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}nav{max-width:1120px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:18px 24px;gap:16px}nav>a{font-size:13px;letter-spacing:.17em;font-weight:700}nav div{display:flex;gap:24px;font-size:12px;color:var(--muted);font-weight:600}nav a:hover{color:var(--accent)}main,footer{max-width:1120px;margin:auto;padding:0 24px}.hero{padding:95px 0 70px;display:grid;grid-template-columns:1fr 230px;align-items:end;gap:30px;border-bottom:1px solid #C99A3E59}.eyebrow{font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}h1{font-size:clamp(38px,6.3vw,78px);letter-spacing:-.065em;line-height:1.2;margin:20px 0;font-weight:700;word-break:keep-all}p{color:var(--muted);margin:12px 0;word-break:keep-all}.hero p{max-width:640px}.button{display:inline-flex;padding:10px 18px;border:1px solid var(--accent);color:var(--accent);font-size:13px;font-weight:700;border-radius:4px;margin-top:16px}.hero .button{background:var(--gold);color:var(--bg)}.button:hover{background:var(--accent);color:var(--bg)}.hero .button:hover{background:var(--ivory);border-color:var(--ivory)}.heroaside{padding:0 0 8px 20px;border-left:1px solid var(--line);font-size:13px}.heroaside strong{display:block;margin-bottom:7px;color:var(--gold)}section{padding:62px 0;border-bottom:1px solid var(--line)}.heading{display:flex;justify-content:space-between;gap:16px;align-items:baseline;margin-bottom:24px}h2{font-size:clamp(24px,3vw,36px);letter-spacing:-.04em;margin:0}.heading span{font-size:12px;color:var(--muted)}.feature{display:grid;grid-template-columns:1.05fr 1fr;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--panel)}.feature>.body{--muted:var(--ink-muted);--line:#D4C7AD;--accent:var(--gold-ink);background:var(--ivory);color:var(--ink)}.feature .tags span{border-color:#9D927B}.art{position:relative;overflow:hidden;min-height:300px;display:flex;flex-direction:column;justify-content:flex-end;padding:28px;background:radial-gradient(ellipse at 72% 23%,#C99A3E33,transparent 53%),linear-gradient(160deg,#344537,var(--bg) 75%)}.art:before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 59px,#F2EDE114 60px),repeating-linear-gradient(0deg,transparent 0 59px,#F2EDE114 60px);pointer-events:none}.art .ring{position:absolute;width:210px;height:210px;border:1px solid #C99A3E88;border-radius:50%;top:35px;right:12%;box-shadow:0 0 0 28px #C99A3E12,0 0 0 56px #C99A3E0C}.art .ring:after{content:'';position:absolute;inset:27%;border:1px solid #C99A3E77;transform:rotate(45deg)}.art b{z-index:1;font-family:Georgia,serif;font-size:clamp(55px,9vw,94px);letter-spacing:.12em;line-height:1}.art small{z-index:1;color:var(--ivory);font-size:11px;letter-spacing:.15em;margin-top:12px}.body{padding:30px}.kicker{color:var(--accent);font-size:11px;letter-spacing:.1em;font-weight:700}h3{font-size:25px;margin:8px 0;letter-spacing:-.03em}.tags{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0}.tags span{font-size:11px;border:1px solid #667263;border-radius:3px;padding:3px 8px;color:var(--muted)}details{border-top:1px solid var(--line);padding-top:14px;margin-top:15px}summary{cursor:pointer;color:var(--accent);font-size:13px;font-weight:600}details p,details li{font-size:14px;color:var(--muted)}details ul{padding-left:20px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}.work{border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--panel)}.miniart{height:150px;padding:24px;display:flex;justify-content:space-between;align-items:end;background:linear-gradient(140deg,#35493D,#26372D)}.miniart b{font-size:46px;letter-spacing:-.06em;line-height:1}.miniart span{font-size:11px;letter-spacing:.13em;color:var(--ivory)}.book{background:var(--ivory);color:var(--bg)}.book span{color:var(--gold-ink)}.work .body{padding:24px}.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.skill{border-top:2px solid var(--accent);padding:16px 0}.skill h3{font-size:18px}.skill p{font-size:14px}.contact{display:flex;align-items:center;justify-content:space-between;gap:24px}.notice{font-size:12px;color:var(--muted)}footer{padding-top:24px;padding-bottom:36px;color:var(--muted);font-size:11px;display:flex;justify-content:space-between} @media(max-width:720px){nav{padding:15px 18px}nav div{gap:12px;font-size:11px}main,footer{padding-left:18px;padding-right:18px}.hero{padding:60px 0 45px;grid-template-columns:1fr;gap:20px}.heroaside{padding-bottom:0}.feature,.grid,.skills{grid-template-columns:1fr}.art{min-height:230px}.body{padding:22px}section{padding:45px 0}.heading{align-items:flex-start}.heading span{max-width:120px;text-align:right}.contact{display:block}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style></head><body><header><nav aria-label="주 메뉴"><a href="#top">PORTFOLIO.</a><div><a href="#works">WORKS</a><a href="#about">ABOUT</a><a href="#contact">CONTACT</a></div></nav></header><main id="top"><div class="hero"><div><div class="eyebrow">GAME DESIGN / NARRATIVE DESIGN</div><h1>이야기를 설계하고,<br>경험을 구현합니다.</h1><p>세계관과 캐릭터의 서사를 플레이어의 선택, 규칙, 상호작용으로 연결하는 게임 기획자를 지향합니다.</p><a class="button" href="#works">대표 프로젝트 보기 ↓</a></div><aside class="heroaside"><strong>기획 포트폴리오</strong>내러티브 디자인<br>게임 시스템 설계<br>프로토타이핑<p>2026 · PORTFOLIO DEMO</p></aside></div><section id="works"><div class="heading"><h2>Selected works</h2><span>01 — 03 / 개인 프로젝트</span></div><article class="feature"><div class="art" aria-label="ELIS 임시 타이포그래피 표지"><div class="ring" aria-hidden="true"></div><b>ELIS</b><small>WESTERNPUNK / POST-APOCALYPSE</small></div><div class="body"><div class="kicker">01 / 대표 게임 프로젝트 · 개발 중</div><h3>PROJECT ELIS</h3><p>누가 더 인간다운가. 황폐한 세계에서 인간과 기계의 경계를 탐구하는 웨스턴펑크 게임 프로젝트.</p><div class="tags"><span>세계관</span><span>시나리오</span><span>전투 시스템</span><span>Unreal Engine 개발</span></div><details><summary>기획 상세 보기</summary><p>서사와 전투를 연결하는 실시간 로그라이트 전투를 설계하고, 탄두 조립과 엄폐·사격의 플레이 흐름을 검토합니다.</p><ul><li>세계관 연표, 캐릭터 및 챕터별 플롯 설계</li><li>분기 선택지와 보상 구조 기획</li><li>전투 조작과 튜토리얼 프로토타입 설계</li></ul><p class="notice">기획서, 실제 게임 화면 및 플레이 영상은 공개 전 추가할 예정인 항목입니다.</p></details></div></article><div class="grid"><article class="work"><div class="miniart"><b>BI.</b><span>VOICE / AVATAR</span></div><div class="body"><div class="kicker">02 / AI 서비스 프로젝트</div><h3>PROJECT BI</h3><p>음성 대화와 화면 속 캐릭터를 결합한 개인 AI 비서 프로토타입.</p><div class="tags"><span>서비스 설계</span><span>AI 활용</span><span>개발 관리</span></div><details><summary>기획 상세 보기</summary><p>음성 인식, 언어 모델, 음성 합성, 아바타 표현을 하나의 사용자 경험으로 통합하는 프로젝트입니다. 응답 지연과 기능 우선순위, 버전별 개선 사항을 관리합니다.</p></details></div></article><article class="work"><div class="miniart book"><b>THU.</b><span>STORY / CONTENT</span></div><div class="body"><div class="kicker">03 / 콘텐츠 기획 프로젝트</div><h3>오늘의 목요일</h3><p>문학 작품을 영상으로 소개하고 오리지널 이야기를 창작하는 콘텐츠 브랜드 기획.</p><div class="tags"><span>브랜딩</span><span>영상 기획</span><span>스토리텔링</span></div><details><summary>기획 상세 보기</summary><p>책 중심의 짧은 영상과 오리지널 이야기 중심의 장편 콘텐츠를 구분하고, 채널의 마스코트와 시각 아이덴티티를 설계합니다.</p></details></div></article></div></section><section id="about"><div class="heading"><h2>How I work</h2><span>기획 방향</span></div><div class="skills"><div class="skill"><div class="eyebrow">01 / Narrative</div><h3>서사와 세계관</h3><p>인물의 동기, 갈등, 선택의 결과를 설계해 이야기와 플레이를 연결합니다.</p></div><div class="skill"><div class="eyebrow">02 / Systems</div><h3>게임 시스템</h3><p>기획 의도를 규칙과 인터페이스, 플레이 흐름으로 구체화합니다.</p></div><div class="skill"><div class="eyebrow">03 / Production</div><h3>기획의 구현</h3><p>프로토타입을 통해 아이디어를 검토하고 결정 사항과 개선 과정을 기록합니다.</p></div></div></section><section id="contact" class="contact"><div><div class="eyebrow">CONTACT</div><h2>함께 만들고 싶은 이야기</h2><p>게임 기획 및 내러티브 디자인 직무를 준비하고 있습니다.</p><p class="notice">예시 사이트 · 실제 이름, 이메일, 이력서 링크는 공개 전 추가해야 합니다.</p></div><a class="button" href="#top">맨 위로 ↑</a></section></main><footer><span>PORTFOLIO / 2026</span><span>DEMO · NOT YET PUBLISHED</span></footer></body></html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="박홍근 — 게임 기획 · 내러티브 디자인 포트폴리오. 이야기를 쓰는 것을 넘어, 이야기를 경험하도록 설계합니다."><title>박홍근 — Game & Narrative Design Portfolio</title><style>
+:root{color-scheme:dark;--bg:#141F1A;--ivory:#F2EDE1;--gold:#C99A3E;--panel:#1D2A23;--text:var(--ivory);--muted:#C4C7B7;--line:#3D4B3F;--accent:var(--gold);--ink:#26372D;--ink-muted:#4F5D50;--gold-ink:#745219}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:5px}
+header{position:sticky;top:0;background:#141F1AF2;z-index:10;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+nav{max-width:1120px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:16px 24px;gap:16px}
+nav>a{font-size:13px;letter-spacing:.17em;font-weight:700}nav>a em{font-style:normal;color:var(--gold)}
+nav div{display:flex;gap:22px;font-size:12px;color:var(--muted);font-weight:600}nav a:hover{color:var(--accent)}
+main,footer{max-width:1120px;margin:auto;padding:0 24px}
+.eyebrow{font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:clamp(36px,6vw,74px);letter-spacing:-.06em;line-height:1.18;margin:18px 0;font-weight:700;word-break:keep-all}
+h1 span{color:var(--gold)}
+p{color:var(--muted);margin:12px 0;word-break:keep-all}
+.hero{padding:90px 0 64px;display:grid;grid-template-columns:1fr 250px;align-items:end;gap:32px;border-bottom:1px solid #C99A3E59}
+.hero p{max-width:640px}
+.button{display:inline-flex;padding:10px 18px;border:1px solid var(--accent);color:var(--accent);font-size:13px;font-weight:700;border-radius:4px;margin:16px 8px 0 0}
+.button.solid{background:var(--gold);color:var(--bg)}.button:hover{background:var(--ivory);border-color:var(--ivory);color:var(--bg)}
+.heroaside{padding:0 0 6px 20px;border-left:1px solid var(--line);font-size:13px;color:var(--muted)}
+.heroaside strong{display:block;color:var(--ivory);font-size:20px;letter-spacing:-.02em}
+.heroaside small{display:block;color:var(--gold);letter-spacing:.12em;font-size:11px;margin-bottom:14px}
+.heroaside dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px}.heroaside dt{color:var(--gold);font-size:11px;letter-spacing:.08em;padding-top:2px}.heroaside dd{margin:0}
+section{padding:62px 0;border-bottom:1px solid var(--line)}
+.heading{display:flex;justify-content:space-between;gap:16px;align-items:baseline;margin-bottom:26px}
+h2{font-size:clamp(24px,3vw,36px);letter-spacing:-.04em;margin:0}.heading span{font-size:12px;color:var(--muted)}
+h3{font-size:23px;margin:8px 0;letter-spacing:-.03em;word-break:keep-all}
+.kicker{color:var(--accent);font-size:11px;letter-spacing:.1em;font-weight:700}
+.status{display:inline-block;font-size:10px;letter-spacing:.08em;padding:2px 7px;border-radius:3px;margin-left:6px;vertical-align:middle;border:1px solid currentColor}
+.status.live{color:#9BC59A}.status.done{color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0}.tags span{font-size:11px;border:1px solid #667263;border-radius:3px;padding:3px 8px;color:var(--muted)}
+details{border-top:1px solid var(--line);padding-top:14px;margin-top:14px}summary{cursor:pointer;color:var(--accent);font-size:13px;font-weight:600}
+details p,details li,.body li{font-size:14px;color:var(--muted)}ul{padding-left:20px;margin:10px 0}li{margin:3px 0;word-break:keep-all}
+.meta{display:grid;grid-template-columns:auto 1fr;gap:3px 14px;font-size:13px;margin:14px 0}.meta dt{color:var(--accent);font-weight:600}.meta dd{margin:0;color:var(--muted)}
+.notice{font-size:12px;color:var(--muted);opacity:.85}
+/* identity */
+.statement{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.statement blockquote{margin:0;font-family:Georgia,'Nanum Myeongjo',serif;font-size:clamp(22px,2.6vw,30px);line-height:1.5;letter-spacing:-.02em;color:var(--ivory);border-left:2px solid var(--gold);padding-left:22px;word-break:keep-all}
+.flow{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;font-size:12px}.flow span{padding:5px 10px;border-radius:20px;background:var(--panel);border:1px solid var(--line)}.flow i{font-style:normal;color:var(--gold);align-self:center}
+/* feature */
+.feature{display:grid;grid-template-columns:1.05fr 1fr;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--panel)}
+.feature>.body{--muted:var(--ink-muted);--line:#D4C7AD;--accent:var(--gold-ink);background:var(--ivory);color:var(--ink)}
+.feature .tags span{border-color:#9D927B}.feature .status.live{color:#3E6B3D}
+.art{position:relative;overflow:hidden;min-height:320px;display:flex;flex-direction:column;justify-content:flex-end;padding:28px;background:radial-gradient(ellipse at 72% 23%,#C99A3E33,transparent 53%),linear-gradient(160deg,#344537,var(--bg) 75%)}
+.art:before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 59px,#F2EDE114 60px),repeating-linear-gradient(0deg,transparent 0 59px,#F2EDE114 60px);pointer-events:none}
+.art .ring{position:absolute;width:210px;height:210px;border:1px solid #C99A3E88;border-radius:50%;top:35px;right:12%;box-shadow:0 0 0 28px #C99A3E12,0 0 0 56px #C99A3E0C}
+.art .ring:after{content:'';position:absolute;inset:27%;border:1px solid #C99A3E77;transform:rotate(45deg)}
+.art b{z-index:1;font-family:Georgia,serif;font-size:clamp(55px,9vw,94px);letter-spacing:.12em;line-height:1}
+.art small{z-index:1;color:var(--ivory);font-size:11px;letter-spacing:.15em;margin-top:12px}
+.body{padding:30px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+.work{border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--panel);display:flex;flex-direction:column}
+.miniart{height:130px;padding:22px 24px;display:flex;justify-content:space-between;align-items:end;background:linear-gradient(140deg,#35493D,#26372D)}
+.miniart b{font-size:40px;letter-spacing:-.06em;line-height:1}.miniart span{font-size:10px;letter-spacing:.13em;color:var(--ivory);text-align:right}
+.miniart.book{background:var(--ivory);color:var(--bg)}.miniart.book span{color:var(--gold-ink)}
+.miniart.gold{background:linear-gradient(140deg,#C99A3E,#8E6B2A);color:var(--bg)}.miniart.gold span{color:var(--bg)}
+.miniart.deep{background:linear-gradient(140deg,#1D2A23,#0E1612);border-bottom:1px solid var(--line)}
+.work .body{padding:22px 24px}
+.subhead{margin:46px 0 4px;font-size:13px;color:var(--gold);letter-spacing:.12em;font-weight:700}
+/* timeline */
+.timeline{list-style:none;padding:0;margin:0;border-left:1px solid var(--line)}
+.timeline li{position:relative;padding:0 0 22px 24px;margin:0}
+.timeline li:before{content:'';position:absolute;left:-5px;top:8px;width:9px;height:9px;border-radius:50%;background:var(--bg);border:1px solid var(--gold)}
+.timeline time{font-size:12px;color:var(--gold);letter-spacing:.05em}.timeline strong{display:block;font-size:17px;color:var(--ivory)}.timeline p{margin:4px 0;font-size:14px}
+.two{display:grid;grid-template-columns:1.1fr 1fr;gap:40px}
+.card{border:1px solid var(--line);border-radius:8px;padding:22px 24px;background:var(--panel)}
+.card h3{font-size:18px;margin-top:4px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.chips span{font-size:12px;padding:3px 9px;border-radius:3px;background:#26372D;color:var(--ivory)}
+.stat{font-family:Georgia,serif;font-size:42px;color:var(--gold);line-height:1;letter-spacing:-.03em}.stat small{font-size:14px;color:var(--muted);font-family:system-ui,sans-serif;margin-left:4px}
+/* ATT */
+.att{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.att div{border-top:2px solid var(--accent);padding:16px 0}
+.att b{font-family:Georgia,serif;font-size:34px;color:var(--gold);letter-spacing:.04em}.att h3{font-size:17px;margin:2px 0 6px}
+.att p{font-size:14px}
+.contact{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.contact .mail{font-size:clamp(20px,3vw,30px);color:var(--ivory);border-bottom:1px solid var(--gold);letter-spacing:-.02em}
+.contact .mail:hover{color:var(--gold)}
+footer{padding-top:24px;padding-bottom:36px;color:var(--muted);font-size:11px;display:flex;justify-content:space-between}
+@media(max-width:860px){.grid3{grid-template-columns:1fr 1fr}}
+@media(max-width:720px){nav{padding:14px 18px}nav div{gap:12px;font-size:11px}nav div a.opt{display:none}main,footer{padding-left:18px;padding-right:18px}.hero{padding:56px 0 42px;grid-template-columns:1fr;gap:22px}.feature,.grid,.grid3,.att,.two,.statement{grid-template-columns:1fr}.statement,.two{gap:26px}.art{min-height:230px}.body{padding:22px}section{padding:45px 0}.heading{align-items:flex-start}.heading span{max-width:130px;text-align:right}.contact{display:block}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header><nav aria-label="주 메뉴"><a href="#top">PARK HONG GEUN<em>.</em></a><div><a href="#about">ABOUT</a><a href="#works">WORKS</a><a href="#career" class="opt">CAREER</a><a href="#writing" class="opt">WRITING</a><a href="#contact">CONTACT</a></div></nav></header>
+<main id="top">
+
+<div class="hero"><div><div class="eyebrow">Game Design / Narrative Design / Content Design</div><h1>이야기를 쓰는 것을 넘어,<br><span>경험하도록</span> 설계합니다.</h1><p>문학을 공부하며 이야기를, QA 현장에서 개발을 배웠습니다. 세계관과 캐릭터의 서사가 플레이어의 선택·규칙·상호작용으로 전달되도록 설계하고, 그 기획이 실제로 구현되는지 직접 프로토타입으로 검증하는 게임 기획자 박홍근입니다.</p><a class="button solid" href="#works">대표 프로젝트 보기 ↓</a><a class="button" href="#contact">연락하기</a></div>
+<aside class="heroaside"><strong>박홍근</strong><small>PARK HONG GEUN</small><dl><dt>희망</dt><dd>시나리오·내러티브 기획<br>퀘스트·콘텐츠 기획<br>시스템 기획</dd><dt>경력</dt><dd>게임 QA (2023 – 2026)</dd><dt>전공</dt><dd>고려대 세종 영어영문학</dd></dl></aside></div>
+
+<section id="about"><div class="heading"><h2>About</h2><span>왜 게임 기획인가</span></div>
+<div class="statement"><div><blockquote>횃불을 들었을 때와 고양이 포션을 마셨을 때, 화면만이 아니라 싸우는 방식이 달라졌다.</blockquote><p class="notice" style="margin-top:14px">— 『위쳐 3』에서 기획자의 길을 시작하게 된 순간</p></div>
+<div><p>그 경험 이후 게임을 이야기를 담는 그릇이 아니라, <b style="color:var(--ivory)">규칙과 시스템으로 새로운 경험을 만드는 매체</b>로 보게 되었습니다. 이후 게임을 할 때마다 “왜 이 시스템을 넣었을까, 플레이어에게 어떤 행동을 유도할까, 이야기와 시스템은 어떻게 맞물릴까”를 묻고, 플레이 경험과 분석을 노션에 기록합니다.</p><p>팀 개발과 QA 실무를 거치며 좋은 아이디어만으로는 좋은 게임이 완성되지 않는다는 것을 배웠습니다. 개발의 시작은 소통이고, 끝은 마감입니다. 그래서 지금은 각 직군의 언어로 소통해 기획 의도대로 결과물이 나오게 하는 기획자를 목표로 합니다.</p>
+<div class="flow"><span>문학과 이야기</span><i>→</i><span>게임 경험 탐구</span><i>→</i><span>팀 게임 개발</span><i>→</i><span>QA 실무</span><i>→</i><span>시스템 기획 · 구현 검증</span></div></div></div>
+</section>
+
+<section id="works"><div class="heading"><h2>Selected works</h2><span>게임 개발 프로젝트</span></div>
+
+<article class="feature"><div class="art" aria-label="ELIS 타이포그래피 표지"><div class="ring" aria-hidden="true"></div><b>ELIS</b><small>WESTERNPUNK / POST-APOCALYPSE</small></div><div class="body"><div class="kicker">01 / 개인 장기 프로젝트 <span class="status live">개발 중</span></div><h3>PROJECT ELIS</h3><p><b>“누가 더 인간다운가?”</b> 인간과 기계의 경계를 묻는 웨스턴펑크 포스트아포칼립스 게임. 세계관 집필부터 전투 시스템 설계, 언리얼 엔진 프로토타입까지 혼자 진행하고 있습니다.</p><div class="tags"><span>세계관·연표</span><span>시나리오·분기</span><span>전투 시스템</span><span>UI 기획</span><span>Unreal Engine</span></div>
+<details><summary>기획 상세 보기</summary><ul><li>세계관과 역사 연표, 캐릭터·팩션·지역 설정, 챕터별 플롯과 트리트먼트</li><li>플레이어 선택에 따른 분기와 팩션 관계·보상 구조</li><li>적의 체력을 그리드로 표현하고 <b>탄두 조립과 사격</b>을 연결한 로그라이트 전투 — 그리드 조작이 ‘실제로 쏘는 감각’과 몰입을 해치지 않는지 검토 중</li><li>디오라마 맵을 허브로, 상호작용을 통해 전투·대화·미니게임 스테이지로 진입하는 구조</li><li>대화·전투 UI 기획, 캐릭터 디자인과 콘셉트 아트</li><li>변경 이력과 개발 인계 체계를 문서화해 작업이 개인의 기억에 의존하지 않도록 관리</li></ul><p class="notice">완성·출시작이 아닌 진행 중인 프로토타입입니다. 기획서와 플레이 영상은 추후 공개 예정입니다.</p></details></div></article>
+
+<div class="grid">
+<article class="work"><div class="miniart gold"><b>LILY.</b><span>FIXER OFFICE<br>SIMULATION</span></div><div class="body"><div class="kicker">02 / 팀 프로젝트 · 5인 <span class="status live">진행 중</span></div><h3>프로젝트 릴리</h3><p>해결사 사무소 시뮬레이션(PC). 시나리오 중심이던 역할을 시스템·콘텐츠 기획과 개발 PM으로 확장한 프로젝트입니다.</p><dl class="meta"><dt>담당</dt><dd>시스템·콘텐츠 기획, 개발 PM</dd><dt>기간</dt><dd>2025.04 ~</dd><dt>팀</dt><dd>기획 1 · 아트 3 · 프로그래머 1</dd></dl>
+<details><summary>기여 상세</summary><ul><li>메인 시스템 코어 루프 기획</li><li>NPC·레벨·시스템 기획, 대사 및 의뢰 스크립트 작성</li><li>개발 일정 관리</li><li>NotebookLM으로 기획서 작성 시간 단축, AI 활용 목업 제작 시도</li></ul></details></div></article>
+
+<article class="work"><div class="miniart"><b>HOST.</b><span>GUILD<br>RECEPTION SIM</span></div><div class="body"><div class="kicker">03 / 팀 프로젝트 · 6인 <span class="status done">종료</span></div><h3>프로젝트 호스트</h3><p>길드 접객 시뮬레이터(PC·모바일). 시스템 구현 방향이 바뀌자 시나리오를 그에 맞게 다시 설계하며, 게임 전체 완성도를 위해 창작 의도를 조정하는 법을 배웠습니다.</p><dl class="meta"><dt>담당</dt><dd>시나리오 기획</dd><dt>기간</dt><dd>2022.03 – 2023.04</dd><dt>팀</dt><dd>기획 2 · 아트 2 · 프로그래머 2</dd></dl>
+<details><summary>기여 상세</summary><ul><li>챕터 1 프로토타입 제작, 세계관·NPC 세부 기획</li><li>NPC 다이얼로그 데이터베이스 작성</li><li>시스템에 맞춘 시나리오 변경</li><li>Notion · Confluence · Google Drive 기반 협업, 리소스·데이터 관리</li></ul></details></div></article>
+
+<article class="work"><div class="miniart book"><b>호연가</b><span>NARRATIVE<br>PLATFORM ADV.</span></div><div class="body"><div class="kicker">04 / 팀 프로젝트 · 4인 <span class="status done">종료</span></div><h3>호연가 — 여우가 사랑하는 이야기</h3><p>모바일 내러티브 플랫폼 어드벤처. 첫 팀 개발에서 같은 기획서도 직군마다 다르게 읽힌다는 것을 겪고, 기획서의 구체성과 정확성의 중요성을 배웠습니다.</p><dl class="meta"><dt>담당</dt><dd>시나리오 기획</dd><dt>기간</dt><dd>2021.03 – 2021.09</dd><dt>팀</dt><dd>기획 1 · 아트 2 · 프로그래머 1</dd></dl>
+<details><summary>기여 상세</summary><ul><li>챕터 1~4 프로토타입 제작, 세계관·NPC 세부 기획</li><li>프로그래머·아트와의 협업 파이프라인 설계</li><li>BGM·캐릭터 외주 진행</li></ul></details></div></article>
+
+<article class="work"><div class="miniart deep"><b>LOGI.</b><span>SOLO DEV<br>AI-ASSISTED</span></div><div class="body"><div class="kicker">05 / 1인 개발</div><h3>이세계 물류센터</h3><p>택배 분류 미니게임(PC). 기획을 문서에 머물게 하지 않고 직접 플레이 가능한 결과물로 확인하기 위해, AI와 협업해 구현부터 리소스까지 혼자 만들었습니다.</p><div class="tags"><span>GPT · Codex 코딩</span><span>Gemini 스프라이트</span><span>ElevenLabs 음성</span><span>Suno BGM</span></div>
+<details><summary>배운 점</summary><ul><li>프롬프트의 밀도와 결과물 품질 관리</li><li>AI를 활용한 액션·프로토타입·툴 제작</li></ul></details></div></article>
+</div>
+
+<div class="subhead">OTHER PROJECTS</div>
+<div class="grid">
+<article class="work"><div class="miniart"><b>BI.</b><span>VOICE / AVATAR</span></div><div class="body"><div class="kicker">AI 서비스 프로토타입 <span class="status live">진행 중</span></div><h3>PROJECT BI</h3><p>음성 대화와 화면 속 아바타를 결합한 개인 AI 비서. 개발 비전공자로서 AI와 협업해 기능을 설계·구현·검증합니다.</p>
+<details><summary>상세 보기</summary><ul><li>음성 인식 · LLM 대화 · 음성 합성 연결, 아바타 표정 구현</li><li>기능별 로드맵과 버전 관리 기준, 반복 오류 재발 방지 구조</li><li>음성 품질·응답 속도·비용 문제를 세분화해 분석</li></ul></details></div></article>
+<article class="work"><div class="miniart book"><b>THU.</b><span>STORY / CONTENT</span></div><div class="body"><div class="kicker">콘텐츠 브랜드 기획 <span class="status live">준비 중</span></div><h3>오늘의 목요일</h3><p>읽은 문학 작품의 질문을 한 장의 원화와 카메라 연출로 풀어내는 쇼츠, 그리고 오리지널 이야기를 담는 콘텐츠 브랜드.</p>
+<details><summary>상세 보기</summary><ul><li>연필·목탄 화풍의 스타일 마스터와 마스코트 ‘목구리’ 설계</li><li>원화 → 패닝·클로즈업 → 자막·음악으로 이어지는 제작 파이프라인 기획</li><li>첫 작품: 카프카 『변신』 30초 쇼츠</li></ul></details></div></article>
+</div>
+</section>
+
+<section id="career"><div class="heading"><h2>Career</h2><span>QA 실무 · 2023 – 2026</span></div>
+<div class="two"><div><ol class="timeline">
+<li><time>2025.08 – 2026.04</time><strong>헥토큐앤엠 · QA Assistant Manager</strong><p>메인 프로젝트(블레이드 & 소울) 외 추가 업무를 맡아 테스트를 직접 설계·진행</p></li>
+<li><time>2024.06 – 2024.07</time><strong>큐오피스 · QA Tester</strong><p>기획자의 시선으로 정성·정량 데이터를 분석하며 업무 수행 — 두 명에게만 주어진 계약 연장 제의 수락</p></li>
+<li><time>2023.11</time><strong>미어캣게임즈 · QA</strong><p>실제 개발 프로세스를 경험하기 위해 QA 업무 시작</p></li>
+</ol>
+<p class="notice">참여 프로젝트</p><div class="chips"><span>창세기전 아수라 프로젝트</span><span>로드나인</span><span>이클립스</span><span>블레이드 & 소울</span><span>블레이드 & 소울 NEO (KR/Global)</span><span>카오스 제로 나이트메어</span><span>STOVE 플랫폼</span></div></div>
+<div style="display:grid;gap:16px">
+<div class="card"><div class="kicker">성실함을 성과로</div><h3>추가로 맡은 테스트 설계</h3><div style="display:flex;gap:28px;margin-top:10px"><div><div class="stat">15<small>인</small></div><p style="font-size:13px">카오스 제로 나이트메어<br>CBT 밸런스 테스트 (무작위 그룹)</p></div><div><div class="stat">20<small>인</small></div><p style="font-size:13px">STOVE 플랫폼<br>사용성 테스트 (선별 그룹)</p></div></div></div>
+<div class="card"><div class="kicker">문제를 발견하는 데서 그치지 않고</div><h3>QA 프로세스 개선</h3><ul><li>소통 비용을 줄이기 위해 Slack 기반 특이사항 히스토리 아카이브 제작</li><li>데이터 스키마 정리</li><li>AI로 기획서와 게임 데이터를 대조해 단순 반복 검수 시간 절약</li></ul></div>
+</div></div>
+</section>
+
+<section id="traits"><div class="heading"><h2>How I work — A.T.T.</h2><span>협업 방식</span></div>
+<div class="att"><div><b>ASK</b><h3>물어본다</h3><p>요구사항을 프롬프트처럼 정리된 질문으로 확인하고, 이해한 내용을 먼저 말해 서로의 해석을 맞춥니다.</p></div><div><b>TALK</b><h3>동기화한다</h3><p>작업 방향을 미리 공유해 사전 피드백을 받고, 중간 보고와 특이사항을 판단 근거와 함께 전달합니다.</p></div><div><b>TRY</b><h3>시도한다</h3><p>문제를 보고하는 데 그치지 않고 해결책을 시도합니다. 히스토리 아카이브, 데이터 정리, 반복 업무 자동화가 그 결과입니다.</p></div></div>
+</section>
+
+<section id="writing"><div class="heading"><h2>Writing & Analysis</h2><span>창작 · 역기획</span></div>
+<div class="grid3">
+<div class="card"><div class="kicker">역기획</div><h3>로스트아크 퀘스트</h3><p>창작 퀘스트를 쓰며 부족했던 문서 구조를 개선하기 위해 진행. 에피소드 › 퀘스트 › 퀘스트 스텝으로 계층을 나누고, 각 단계의 기획 의도·흐름·예외 처리를 정리했습니다.</p></div>
+<div class="card"><div class="kicker">창작 기획</div><h3>로스트아크 퀘스트</h3><p>레퍼런스 로어를 활용해 깊이 있는 유저층의 공감을 유도하는 퀘스트 창작. 컷씬 리소스 가이드라인을 만들고 이를 바탕으로 AI 목업을 제작했습니다.</p></div>
+<div class="card"><div class="kicker">창작 기획</div><h3>림버스 컴퍼니 캐릭터</h3><p>메인 챕터·서브 이벤트 로테이션을 고려한 팩션 선정, 전투 메타에 맞춘 목표와 트레잇 설계, 문학 속 인물의 재해석. 전용 스크립트·배경·BGM은 AI로 제작했습니다.</p></div>
+<div class="card"><div class="kicker">소설</div><h3>호연가 소설화</h3><p>프로젝트 호연가의 내러티브를 4부 구성의 문학 소설로 집필 — 여우를 살린 소연 스님과, 그를 찾아 영물의 숲을 헤매는 여우의 이야기.</p></div>
+<div class="card"><div class="kicker">웹소설 · 콘티</div><h3>루체르니아 IP</h3><p>프로젝트 호스트의 프리퀄을 웹소설 형태로 집필하고, 스토리보드 콘티를 작성해 웹툰화를 시도했습니다.</p></div>
+<div class="card"><div class="kicker">습관</div><h3>데일리 묘사 노트</h3><p>무작위 콘텐츠와 장면을 골라 텍스트로 묘사하고, 그 결과를 AI 소스로 삼아 장면을 재구성하는 연습을 이어가고 있습니다.</p></div>
+</div>
+</section>
+
+<section id="skills"><div class="heading"><h2>Play & Tools</h2><span>경험과 도구</span></div>
+<div class="two"><div class="card"><div class="kicker">넓고 깊게 플레이합니다</div><h3>로스트아크 캐릭터 육성 부문 상위 0.86%</h3><p style="font-size:14px">(2025년 기준) 6캐릭터 제한을 넘어 매 시즌 신규 캐릭터를 육성하고, 최상위 콘텐츠 전부 클리어와 PvP 섬 점령을 경험했습니다. 동시에 특이한 시스템과 내러티브로 주목받은 다양한 장르의 게임을 찾아 플레이하고 분석합니다.</p></div>
+<div><p class="notice">기획 · 협업</p><div class="chips"><span>Excel</span><span>PowerPoint</span><span>Word</span><span>Jira</span><span>Confluence</span><span>Notion</span><span>Slack</span><span>Google Drive</span><span>OneDrive</span></div>
+<p class="notice" style="margin-top:18px">엔진 · 아트</p><div class="chips"><span>Unreal Engine</span><span>Unity</span><span>Clip Studio</span><span>Procreate</span></div>
+<p class="notice" style="margin-top:18px">AI 제작 도구</p><div class="chips"><span>Claude</span><span>ChatGPT · Codex</span><span>Gemini</span><span>NotebookLM</span><span>ElevenLabs</span><span>Suno</span></div>
+<p class="notice" style="margin-top:14px">게임 엔진과 코드는 학습과 AI 협업으로 프로토타입을 구현하는 단계입니다.</p></div></div>
+</section>
+
+<section id="contact" class="contact"><div><div class="eyebrow">Contact</div><h2>함께 만들고 싶은 이야기가 있다면</h2><p>게임 시나리오·내러티브, 퀘스트·콘텐츠, 시스템 기획 직무에 지원하고 있습니다.</p><p style="margin-top:20px"><a class="mail" href="mailto:johnpark14@naver.com">johnpark14@naver.com</a></p></div><a class="button" href="#top">맨 위로 ↑</a></section>
+</main>
+<footer><span>© 2026 박홍근 PARK HONG GEUN</span><span>GAME · NARRATIVE DESIGN PORTFOLIO</span></footer>
+</body></html>
