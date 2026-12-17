@@ -17,34 +17,26 @@ function cycle(){
   elis=byId('works').classList.toggle('elis');
   feature.querySelector('h1').textContent=elis?'PROJECT ELIS':first;
   byId('tagline').textContent=elis?'장갑을 읽고 탄약을 조합하는 웨스턴펑크 로그라이트':tagline;
-  byId('genre').innerHTML=elis?'전투 설계 <span>·</span> Unreal Engine <span>·</span> 1인 개발':genre;
-  byId('read').href=elis?'#project-elis':'#let-me-in';
-  byId('watch').querySelector('span').textContent=elis?'오프닝 영상':'티저 영상';
+  byId('genre').innerHTML=elis?'전투 설계 <span>·</span> Unreal Engine <span>·</span> 1인 개발 · AI 활용':genre;
+  byId('read').href=elis?'elis.html':'let-me-in.html';
+  byId('watch').querySelector('span').textContent=elis?'전투 영상':'티저 영상';
+  byId('read').firstChild.textContent=elis?'전투 설계 보기 ':'유령 시스템 보기 ';
   byId('page').textContent=elis?'02':'01';
 }
 byId('prev').onclick=byId('next').onclick=cycle;
 const cinema=byId('cinema');
 byId('watch').onclick=()=>{
   const v=cinema.querySelector('video');
-  v.src=elis?'assets/elis/opening.mp4':'assets/let-me-in/teaser.mp4';
+  v.src=elis?'assets/elis/combat-demo.mp4':'assets/let-me-in/teaser.mp4';
   cinema.showModal();
   v.play().catch(()=>{});
 };
-const studyTarget=()=>byId(location.hash.slice(1))?.closest('.study');
-function route(){
-  const dialog=studyTarget();
-  document.querySelectorAll('.study[open]').forEach(d=>{if(d!==dialog)d.close()});
-  if(!dialog)return;
-  dialog.showModal();
-  dialog.scrollTop=0;
-  if(location.hash==='#elis-sim')byId('elis-sim').scrollIntoView({block:'center'});
+
+cinema.onclick=e=>{if(e.target===cinema || e.target.closest('.close'))cinema.close()};
+cinema.onclose=()=>cinema.querySelector('video').pause();
+function oldLinks(){
+ const dest=new Map([['#let-me-in','let-me-in.html'],['#project-elis','elis.html'],['#elis-sim','elis.html#elis-sim'],['#elis-gameplay','elis.html#demo'],['#lucernia','assets/docs/teams.pdf#page=4'],['#hoyeonga-novel','assets/docs/teams.pdf#page=4']]);
+ if(dest.has(location.hash))location.replace(dest.get(location.hash));
 }
-document.querySelectorAll('.study,#cinema').forEach(d=>{
-  d.addEventListener('click', e=>{if(e.target===d||e.target.closest('.close'))d.close()});
-  d.addEventListener('close',()=>{
-    d.querySelectorAll('video').forEach(v=>v.pause());
-    if(studyTarget()===d)history.replaceState(null,'',location.pathname+location.search);
-  });
-});
-window.addEventListener('hashchange',route);
-route();
+window.addEventListener('hashchange',oldLinks);
+oldLinks();
