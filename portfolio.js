@@ -16,18 +16,18 @@ let elis=false;
 function cycle(){
   elis=byId('works').classList.toggle('elis');
   feature.querySelector('h1').textContent=elis?'PROJECT ELIS':first;
-  byId('tagline').textContent=elis?'장갑을 읽고 탄약을 조합하는 웨스턴펑크 로그라이트':tagline;
-  byId('genre').innerHTML=elis?'전투 설계 <span>·</span> Unreal Engine <span>·</span> 1인 개발 · AI 활용':genre;
+  byId('tagline').textContent=elis?'연구소의 복도에서 어린 시절을 마주하는 웨스턴펑크 로그라이트':tagline;
+  byId('genre').innerHTML=elis?'시나리오·컷신 <span>·</span> Unreal Engine <span>·</span> 1인 개발 · AI 활용':genre;
   byId('read').href=elis?'elis.html':'let-me-in.html';
-  byId('watch').querySelector('span').textContent=elis?'전투 영상':'티저 영상';
-  byId('read').firstChild.textContent=elis?'전투 설계 보기 ':'유령 시스템 보기 ';
+  byId('watch').querySelector('span').textContent=elis?'오프닝 영상':'티저 영상';
+  byId('read').firstChild.textContent=elis?'연출 기획 보기 ':'저택 탐색 보기 ';
   byId('page').textContent=elis?'02':'01';
 }
 byId('prev').onclick=byId('next').onclick=cycle;
 const cinema=byId('cinema');
 byId('watch').onclick=()=>{
   const v=cinema.querySelector('video');
-  v.src=elis?'assets/elis/combat-demo.mp4':'assets/let-me-in/teaser.mp4?v=B';
+  v.src=elis?'assets/elis/opening.mp4':'assets/let-me-in/teaser.mp4?v=B';
   cinema.showModal();
   v.play().catch(()=>{});
 };

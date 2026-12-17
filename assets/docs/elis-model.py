@@ -116,3 +116,12 @@ if __name__=="__main__":
         rng=Random(7)
         left=[run(count,ap,rng,frag,std) for _ in range(3000)]
         print(count,ap,frag,std,left.count(0),len(left),min(left),round(sum(left)/len(left),3),sep=",",flush=True)
+
+    print("Reverse aim tie order (E5 to A1)")
+    for shapes in SHAPES:
+        shapes.reverse()
+    choices.cache_clear()
+    for ap,frag,std in [(12,9,12),(16,10,7),(15,11,7)]:
+        rng=Random(7)
+        left=[run(5,ap,rng,frag,std) for _ in range(3000)]
+        print(5,ap,frag,std,left.count(0),len(left),min(left),round(sum(left)/len(left),3),sep=",",flush=True)
