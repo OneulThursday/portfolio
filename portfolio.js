@@ -27,7 +27,7 @@ byId('prev').onclick=byId('next').onclick=cycle;
 const cinema=byId('cinema');
 byId('watch').onclick=()=>{
   const v=cinema.querySelector('video');
-  v.src=elis?'assets/elis/combat-demo.mp4':'assets/let-me-in/teaser.mp4';
+  v.src=elis?'assets/elis/combat-demo.mp4':'assets/let-me-in/teaser.mp4?v=B';
   cinema.showModal();
   v.play().catch(()=>{});
 };

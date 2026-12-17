@@ -44,9 +44,9 @@ def choices(grid):
                 options.append((h,s,hits,hits.bit_count(),2*extra,penalty))
     return options
 
-def run(count,ap,rng,frag=9):
+def run(count,ap,rng,frag=9,std=12):
     boards=[mask(BODY)]*count
-    ammo=[ap,frag,12]
+    ammo=[ap,frag,std]
     heads=[qty for _,qty in HEADS]
     while any(boards):
         best=-10
@@ -65,9 +65,54 @@ def run(count,ap,rng,frag=9):
         ammo[s]-=1
     return 0
 
+# (hunter, head index, shell index, aim). Column A to E, row 1 to 5.
+PLAN = [
+    (1, 4, 0, 'D3'),
+    (1, 6, 1, 'D5'),
+    (1, 4, 1, 'B3'),
+    (1, 0, 0, 'B1'),
+    (2, 0, 1, 'C5'),
+    (2, 7, 0, 'C2'),
+    (2, 0, 1, 'C3'),
+    (2, 7, 0, 'C4'),
+    (3, 4, 0, 'D3'),
+    (3, 6, 1, 'D5'),
+    (3, 0, 1, 'B2'),
+    (3, 2, 0, 'B1'),
+    (3, 2, 2, 'A3'),
+    (4, 0, 0, 'B1'),
+    (4, 0, 0, 'B4'),
+    (4, 0, 1, 'C3'),
+    (4, 0, 1, 'D5'),
+    (4, 7, 0, 'C3'),
+    (5, 0, 0, 'D4'),
+    (5, 5, 0, 'B3'),
+    (5, 6, 1, 'C3'),
+    (5, 4, 0, 'D2'),
+    (5, 5, 2, 'A2'),
+]
+
+def verify():
+    ammo = [12, 9, 12]
+    heads = [qty for _,qty in HEADS]
+    boards = [mask(BODY)]*5
+    assert len(PLAN)==23
+    for n,h,s,aim in PLAN:
+        idx=(ord(aim[0])-65)*5+int(aim[1])-1
+        hits=SHAPES[h][idx] & boards[n-1] & (NORMAL | SPECIAL[s])
+        assert hits and heads[h]>0 and ammo[s]>0
+        heads[h]-=1
+        ammo[s]-=1
+        boards[n-1]^=hits
+    assert not any(boards) and ammo==[0,0,10]
+    return ammo
+
 if __name__=="__main__":
-    print("hunters,AP,FRAG,cleared,runs,min_left,mean_left")
-    for count,ap,frag in [(4,12,9),(5,12,9),(5,16,9),(5,20,9),(5,16,10),(5,16,12),(5,12,12),(4,16,12)]:
+    print("23-shot replay: shells left",verify())
+    print("hunters,AP,FRAG,STD,cleared,runs,min_left,mean_left")
+    original=[(4,12,9),(5,12,9),(5,16,9),(5,20,9),(5,16,10),(5,16,12),(5,12,12),(4,16,12)]
+    controls=[(5,16,9,8),(5,17,9,7),(5,16,10,7),(5,15,10,8),(5,15,11,7)]
+    for count,ap,frag,std in [(*v,12) for v in original]+controls:
         rng=Random(7)
-        left=[run(count,ap,rng,frag) for _ in range(3000)]
-        print(count,ap,frag,left.count(0),len(left),min(left),round(sum(left)/len(left),3),sep=",",flush=True)
+        left=[run(count,ap,rng,frag,std) for _ in range(3000)]
+        print(count,ap,frag,std,left.count(0),len(left),min(left),round(sum(left)/len(left),3),sep=",",flush=True)
